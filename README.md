@@ -12,8 +12,10 @@ IPTV 播放源地址：https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/h
   
 TVbox 多仓接口：https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.json  
 
+影视仓 无门槛教程：https://cicivi.github.io/jsyd-iptv/ysc-guide.html
+
 背景墙纸一：https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/wall.png  
 
 背景墙纸二：https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/slim.png  
   
-![image](doc/示例.jpg)
+![image](docs/示例.jpg)
