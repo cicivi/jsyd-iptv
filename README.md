@@ -39,8 +39,8 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 | 分&nbsp;组 | &nbsp;&nbsp;数&nbsp;量&nbsp;&nbsp; | 说&nbsp;明 |
 | :--- | :---: | :--- |
 | 央视频道 | 29 | 央视全套，含风云系列、央视台球等付费频道 |
-| 卫视频道 | 43 | 全国各省市卫视，含凤凰卫视三套，以及第一财经、金鹰卡通、卡酷少儿等特色频道 |
-| 江苏省内 | 58 | 省级频道与 13 市地方台，覆盖南京、苏州、无锡、徐州等市及下辖县市 |
+| 卫视频道 | 43 | 全国各省市卫视，含凤凰卫视三套 |
+| 江苏省内 | 58 | 省级频道与 13 市地方台 |
 | 4K8K频道 | 18 | 央视 4K/8K、咪咕 4K 及各省卫视 4K 版本 |
 | NewTV频道 | 22 | 剧场、电影、军事、综艺等轮播频道 |
 | 广播Radio | 9 | 江苏本地广播电台 |
@@ -65,7 +65,7 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 
 ### 1. TVbox 多仓
 
-聚合了 10+ 个第三方单仓接口，方便在软件内直接切换。
+聚合 10+ 优质单仓接口，方便软件内直接切换。
 
 ```text
 https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.json
@@ -73,13 +73,13 @@ https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.jso
 
 ### 2. 影视仓教程
 
-面向新手的图文教程，从寻找影片到解决卡顿。
+面向新手的图文教程，从检索影片到解决卡顿问题。
 
-在线地址：https://cicivi.github.io/jsyd-iptv/ysc-guide.html
+在线阅读：https://cicivi.github.io/jsyd-iptv/ysc-guide.html
 
 ### 3. 背景墙纸
 
-两张 1920×1080 墙纸，可用作 APP 界面背景。
+两张 1920×1080 墙纸，可用作电视桌面背景。
 
 | 墙纸一 | 墙纸二 |
 | :---: | :---: |
