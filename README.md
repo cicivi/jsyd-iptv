@@ -14,7 +14,7 @@ OTT 魔百和信源 · 自用不定期更新 · 涵盖央视卫视、省内各�
 </div>
 
 > [!WARNING]
-> **仅支持江苏移动宽带、移动蜂窝网络下使用。** 其它运营商网络下无法播放，并非源失效。
+> **仅支持江苏移动宽带、蜂窝网络下使用。** 其它运营商网络下无法播放，并非源失效。
 
 ## 订阅地址
 
@@ -26,24 +26,20 @@ https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/iptv.m3u8
 
 ### 关于播放链接
 
-信源来自**魔百和**平台，链接形如：
-
 ```text
 http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 ```
 
-`ContentID`（`322122****`）是频道的唯一标识，前六位固定，**变更后四位即换台**。末尾的 `.m3u8` 是 HLS 索引文件，播放器据此拉取分片。
-
-江苏移动另有银河（GITV）平台信源，域名与 ID 体系均不同，两者无法互相套用，本项目未收录。
+信源来自**魔百和**平台。`ContentID`（`322122****`）是频道的唯一标识，前六位固定，**变更后四位即换台**。末尾的 `index.m3u8` 是 HLS 索引文件，播放器据此拉取分片。江苏移动另有银河（GITV）平台信源，域名与 ID 体系均不同，两者无法互相套用，本项目未收录。
 
 ## 频道一览
 
 共 **210** 个频道、**12** 个分组。
 
-| 分组 | &nbsp;&nbsp;数&nbsp;量&nbsp;&nbsp; | 说明 |
+| 分&nbsp;组 | &nbsp;&nbsp;数&nbsp;量&nbsp;&nbsp; | 说&nbsp;明 |
 | :--- | :---: | :--- |
 | 央视频道 | 29 | 央视全套，含风云系列、央视台球等付费频道 |
-| 卫视频道 | 43 | 全国各省市卫视，含凤凰卫视三套，以及第一财经、金鹰卡通、卡酷少儿等专业频道 |
+| 卫视频道 | 43 | 全国各省市卫视，含凤凰卫视三套，以及第一财经、金鹰卡通、卡酷少儿等特色频道 |
 | 江苏省内 | 58 | 省级频道与 13 市地方台，覆盖南京、苏州、无锡、徐州等市及下辖县市 |
 | 4K8K频道 | 18 | 央视 4K/8K、咪咕 4K 及各省卫视 4K 版本 |
 | NewTV频道 | 22 | 剧场、电影、军事、综艺等轮播频道 |
@@ -54,8 +50,6 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 | 影视频道 | 4 | 黑莓电影、高分电影等 |
 | 音乐频道 | 4 | 咪咕音乐、QQ 音乐台等 |
 | 街景直播 | 3 | 南京长江大桥、南京南站、新街口 |
-
-4K8K 分组中的 CCTV 1 / 3 / 5 / 16 为 4K 版本，与「央视频道」中的同名普通版本并存，并非重复条目。
 
 ## 效果展示
 
@@ -69,7 +63,7 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 
 以下内容与直播源本体相互独立，更新节奏不同步。
 
-### TVbox 多仓
+### 1. TVbox 多仓
 
 聚合了 10+ 个第三方单仓接口，方便在软件内直接切换。
 
@@ -77,13 +71,13 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.json
 ```
 
-### 影视仓教程
+### 2. 影视仓教程
 
 面向新手的图文教程，从寻找影片到解决卡顿。
 
 在线地址：https://cicivi.github.io/jsyd-iptv/ysc-guide.html
 
-### 背景墙纸
+### 3. 背景墙纸
 
 两张 1920×1080 墙纸，可用作 APP 界面背景。
 
@@ -98,7 +92,7 @@ https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.jso
 
 - 节目单：[老张的EPG](https://epg.51zmt.top:8001/)
 - 台标：[@taksssss](https://github.com/taksssss/tv)、[@vircloud](https://github.com/vircloud/TVLogo)、[@dxdragon](https://github.com/dxdragon/myTV)
-- 编撰参考：[@fanmingming](https://github.com/fanmingming/live)，对大佬表示膜拜
+- 编撰参考：[@fanmingming](https://github.com/fanmingming/live)
 - 频道整理：恩山论坛各位大佬
 
 感谢以上各位的辛苦付出与帮助。如本项目有任何不当之处，欢迎批评指正。
