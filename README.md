@@ -1,8 +1,8 @@
 <div align="center">
 
-# jsyd-iptv
+# 江苏移动 IPTV 直播源
 
-**江苏移动 IPTV 直播源**
+**cicivi/jsyd-iptv**
 
 OTT 魔百和信源 · 自用不定期更新 · 涵盖央视卫视、省内各市、NewTV 频道等
 
