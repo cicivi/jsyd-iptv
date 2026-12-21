@@ -19,7 +19,7 @@ OTT 魔百和信源 · 自用不定期更新 · 涵盖央视卫视、省内各�
 ## 订阅地址
 
 ```text
-https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/iptv.m3u8
+https://raw.githubusercontent.com/cicivi/jsyd-iptv/main/m3u/iptv.m3u8
 ```
 
 播放列表已内置节目单（`x-tvg-url`）与台标（`tvg-logo`）地址，支持节目单的播放器可实现回看。
@@ -68,7 +68,7 @@ http://ott.mobaibox.com/PLTV/3/224/322122****/index.m3u8
 聚合 10+ 优质单仓接口，方便软件内直接切换。
 
 ```text
-https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.json
+https://raw.githubusercontent.com/cicivi/jsyd-iptv/main/m3u/tvbox.json
 ```
 
 ### 2. 影视仓教程
@@ -84,7 +84,7 @@ https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/m3u/tvbox.jso
 | 墙纸一 | 墙纸二 |
 | :---: | :---: |
 | <img src="wall.png" alt="背景墙纸一" width="100%"> | <img src="slim.png" alt="背景墙纸二" width="100%"> |
-| [wall.png](https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/wall.png) | [slim.png](https://raw.githubusercontent.com/cicivi/jsyd-iptv/refs/heads/main/slim.png) |
+| [wall.png](https://raw.githubusercontent.com/cicivi/jsyd-iptv/main/wall.png) | [slim.png](https://raw.githubusercontent.com/cicivi/jsyd-iptv/main/slim.png) |
 
 ---
 
